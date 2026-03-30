@@ -3,7 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aryan Paudel · let's talk</title>
+    <title>Aryan Paudel · Yuhuhuhuhu</title>
+<link rel="icon" type="image/png" href="/images/favicon.png" sizes="96x96" />
     <!-- Tailwind + Font Awesome -->
     @vite(['resources/css/app.css','resources/js/app.js'])
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">

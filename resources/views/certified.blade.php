@@ -1,55 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aryan Paudel · certifications</title>
-    <!-- Tailwind + Font Awesome -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        body { font-family: 'Inter', system-ui, sans-serif; background: #f8fafc; }
-        @import url('https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap');
-        .gradient-text {
-            background: linear-gradient(135deg, #2563eb, #7c3aed);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .cert-card {
-            transition: all 0.3s ease;
-            background: white;
-            border: 1px solid #eef2f6;
-        }
-        .cert-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 25px 35px -12px rgba(37,99,235,0.15);
-            border-color: #2563eb;
-        }
-        .badge-icon {
-            width: 48px;
-            height: 48px;
-            background: linear-gradient(135deg, #2563eb10, #7c3aed10);
-            border-radius: 16px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-        .certificate-preview {
-            background: linear-gradient(145deg, #f1f5f9, #ffffff);
-            border: 2px dashed #2563eb30;
-            transition: all 0.3s;
-        }
-        .certificate-preview:hover {
-            border-color: #2563eb;
-            transform: scale(1.02);
-        }
-    </style>
-</head>
-<body class="text-slate-800 antialiased">
-    <x-navbar/>
-
-    <!-- NAVBAR (same as before) -->
-
+<x-layout>
 
     <main class="max-w-6xl mx-auto px-6 md:px-8 py-12">
 
@@ -117,7 +66,7 @@
                                 <!-- Certificate mockup with the PDF content -->
                                 <div class="absolute inset-0 p-5 flex flex-col">
                                     <div class="text-center mb-3">
-                                 
+
                                         <div class="w-12 h-12 bg-red-600 rounded-full mx-auto mb-2 flex items-center justify-center">
                                             <i class="fas fa-code text-white text-xl"></i>
                                         </div>
@@ -392,16 +341,5 @@
         </section>
     </main>
 
-    <!-- simple footer -->
-    <footer class="text-center text-slate-400 text-sm py-6 border-t border-slate-200 max-w-6xl mx-auto">
-        <span>📞 9827371142  |  ✉️ aryanpaudel44@gmail.com  |  ⚡ Code IT Laravel Certified</span>
-    </footer>
 
-    <!-- tiny script for mobile menu -->
-    <script>
-        document.getElementById('menu-btn')?.addEventListener('click', function() {
-            alert('Mobile menu would open here — implement as needed');
-        });
-    </script>
-</body>
-</html>
+</x-layout>

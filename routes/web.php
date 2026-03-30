@@ -17,7 +17,8 @@ Route::get('/certificate', function () {
     return view('certified');
 });
 Route::get('/contact/touch', function () {
-    return view('contact.touch');
+    $feedbacks = course::all();
+    return view('contact.touch' ,compact('feedbacks'));
 });
 Route::get('/contact/feedback', function () {
     return view('contact.feedback');

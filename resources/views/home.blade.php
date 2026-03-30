@@ -37,7 +37,7 @@
             </div>
         </div>
         <div class="flex-1 flex flex-col items-center gap-4">
-            <img src="https://ui-avatars.com/api/?name=Aryan+Paudel&size=180&background=2563eb&color=fff&rounded=true" alt="Aryan" class="w-44 h-44 rounded-full border-4 border-white shadow-xl object-cover">
+            <img src="images/portfolio image.png" alt="Aryan" class="w-44 h-44 rounded-full border-4 border-white shadow-xl object-cover">
             <div class="bg-white rounded-3xl shadow-2xl p-6 border border-slate-100 w-64 text-center">
                 <i class="fas fa-circle-check text-4xl text-green-500 mb-3"></i>
                 <p class="font-semibold">ready to collaborate</p>

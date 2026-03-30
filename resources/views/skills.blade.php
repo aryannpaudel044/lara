@@ -1,46 +1,5 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Aryan Paudel · fullstack portfolio</title>
-    <!-- Tailwind + Font Awesome -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-        body { font-family: 'Inter', system-ui, sans-serif; background: #f8fafc; }
-        @import url('https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap');
-        .gradient-text {
-            background: linear-gradient(135deg, #2563eb, #7c3aed);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
-        }
-        .project-card-hover:hover { transform: translateY(-4px); box-shadow: 0 20px 30px -12px rgba(37,99,235,0.2); }
-        .skill-tag {
-            transition: all 0.2s;
-            background: white;
-            border: 1px solid #e2e8f0;
-            color: #1e293b;
-        }
-        .skill-tag:hover {
-            background: #2563eb;
-            color: white;
-            border-color: #2563eb;
-            transform: translateY(-2px);
-        }
-        .skill-category {
-            background: linear-gradient(145deg, #ffffff, #f8fafc);
-            border: 1px solid #eef2f6;
-        }
-    </style>
-</head>
-<body class="text-slate-800 antialiased">
-    <x-navbar/>
-
-    <!-- NAVIGATION -->
-
-
-    <main class="max-w-6xl mx-auto px-6 md:px-8">
+<x-layout>
+     <main class="max-w-6xl mx-auto px-6 md:px-8">
 
 
         <!-- HERO SECTION (same) -->
@@ -70,7 +29,7 @@
             </div>
             <!-- photo -->
             <div class="flex-1 flex flex-col items-center gap-4">
-                <img src="https://ui-avatars.com/api/?name=Aryan+Paudel&size=180&background=2563eb&color=fff&rounded=true" alt="Aryan" class="w-44 h-44 rounded-full border-4 border-white shadow-xl object-cover">
+                <img src="images/portfolio image.png" alt="Aryan" class="w-44 h-44 rounded-full border-4 border-white shadow-xl object-cover">
                 <div class="bg-white rounded-3xl shadow-2xl p-6 border border-slate-100 w-64 text-center">
                     <i class="fas fa-circle-check text-4xl text-green-500 mb-3"></i>
                     <p class="font-semibold">ready to collaborate</p>
@@ -366,9 +325,4 @@
             </div>
         </section>
     </main>
-
-    <footer class="text-center text-slate-400 text-sm py-6 border-t border-slate-200 max-w-6xl mx-auto">
-        <span>📞 9827371142  |  ✉️ aryanpaudel44@gmail.com  |  ⚡ Laravel expert available for freelance</span>
-    </footer>
-</body>
-</html>
+</x-layout>
